@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2025 Aşk Defterimiz</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+
+  <meta name="theme-color" content="#080808">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- 🔐 KİLİT + ŞİFRE -->
+<div id="lockScreen">
+  <div class="lock-content">
+    <h1>CEMRE</h1>
+    <input type="password" id="password" placeholder="Şifre">
+    <p id="lockHint">dokun ve başla</p>
+  </div>
+</div>
+
+<!-- 🎵 MÜZİK -->
+<audio id="bgMusic" src="muzik.mp3" loop></audio>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="intro-content">
+    <h1 class="brand">2025 AŞK DEFTERİMİZ</h1>
+    <div class="line"></div>
+    <p class="tagline">DEĞERLİ ANILARIMIZ</p>
+  </div>
+</section>
+
+<!-- GALERİ -->
+<div id="gallery" class="luxury-grid"></div>
+
+<!-- ⏳ SAYAÇ -->
+<section class="counter">
+  <p>Birlikte geçen süre</p>
+  <h2 id="timeCounter"></h2>
+</section>
+
+<!-- FOOTER -->
+<footer class="luxury-footer">
+  <p>BİR ÖMÜR BİRLİKTE SEVGİLİM</p>
+  <h2>31 / 12 / 2025</h2>
+</footer>
+
+<!-- 💌 FINAL -->
+<div id="finalModal">
+  <div class="final-content">
+    <h2>Cemre</h2>
+    <p>
+      Bu son değil.<br>
+      Bu, birlikte yazdığımız<br>
+      en güzel başlangıç.
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("service-worker.js");
+  });
+}
+</script>
+
+</body>
+</html>
